@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Combination Switcher</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+
+</head>
+<body>
+
+    <div id="colorContainer">
+        <div id="colorLeft"></div>
+        <div id="colorRight"></div>
+    </div>
+
+    <button onclick="changeColorCombination()">Change Color Combination</button>
+
+    <script>
+        let isBlackWhite = true;
+
+        function changeColorCombination() {
+            const colorLeft = document.getElementById("colorLeft");
+            const colorRight = document.getElementById("colorRight");
+
+            if (isBlackWhite) {
+                colorLeft.style.backgroundColor = "palegreen";
+                colorRight.style.backgroundColor = "cyan";
+            } else {
+                colorLeft.style.backgroundColor = "black";
+                colorRight.style.backgroundColor = "white";
+            }
+
+            isBlackWhite = !isBlackWhite;
+        }
+    </script>
+</body>
+</html>
