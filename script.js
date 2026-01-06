@@ -1,5 +1,5 @@
+<button onclick="changeColorCombination()">Change Color Combination</button>
 let isBlackWhite = true;
-
 function changeColorCombination() {
     const colorLeft = document.getElementById("colorLeft");
     const colorRight = document.getElementById("colorRight");
